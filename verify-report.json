@@ -1,0 +1,96 @@
+{
+  "at": "2026-12-10T08:27:41.021Z",
+  "ok": true,
+  "workspace": "/Users/apple/Documents/irise-all/work-cases-dev/cases/toastfolio/workspace",
+  "environment": "prod",
+  "sourceZip": {
+    "bytes": 377534,
+    "mib": 0.36,
+    "limitMib": 4,
+    "withinLimit": true,
+    "largest": [
+      {
+        "file": "prototype/dist/table.html",
+        "kib": 170
+      },
+      {
+        "file": "prototype/pnpm-lock.yaml",
+        "kib": 24
+      },
+      {
+        "file": "prototype/.irise/shared-build/shared.js",
+        "kib": 9
+      },
+      {
+        "file": "prototype/rspack.config.ts",
+        "kib": 7
+      },
+      {
+        "file": "prototype/tools/theme-token-vars.ts",
+        "kib": 7
+      },
+      {
+        "file": "prototype/src/pages/table/source/spiral-demo/SpiralGallery.tsx",
+        "kib": 6
+      },
+      {
+        "file": "prototype/src/pages/table/source/style.css",
+        "kib": 6
+      },
+      {
+        "file": "prototype/src/pages/table/source/receipt-demo/ReceiptDemo.tsx",
+        "kib": 5
+      }
+    ]
+  },
+  "auditFindings": [
+    {
+      "level": "warn",
+      "code": "anchor-dynamic-href",
+      "message": "<a href={value}> cannot be checked statically; make sure every value is an external https/mailto/tel URL, otherwise use <button type=\"button\">",
+      "where": [
+        "prototype/src/pages/table/source/butter-demo/ButterCanvasSurface.tsx:196",
+        "prototype/src/pages/table/source/components/ProjectVideo.tsx:7"
+      ],
+      "count": 2
+    }
+  ],
+  "steps": [
+    {
+      "step": "typecheck",
+      "ok": true
+    },
+    {
+      "step": "ojo prototype validate --prebuild",
+      "ok": true
+    },
+    {
+      "step": "navigation table",
+      "ok": true
+    },
+    {
+      "step": "editor preflight (plan + shared bindings)",
+      "ok": true
+    },
+    {
+      "step": "rebuild shared kit",
+      "ok": true
+    },
+    {
+      "step": "rebuild page table",
+      "ok": true
+    },
+    {
+      "step": "ojo prototype build",
+      "ok": true
+    },
+    {
+      "step": "state snapshots",
+      "ok": true
+    },
+    {
+      "step": "editability audit",
+      "ok": true
+    }
+  ]
+}
