@@ -1,0 +1,149 @@
+{
+  "changed_files": [
+    "prototype/delivery/artifacts/page-plan.json",
+    "prototype/src/pages/table/source/receipt-demo/ReceiptContent.tsx",
+    "prototype/src/pages/table/dist/table.html",
+    "prototype/src/pages/table/dist/table.js",
+    "prototype/src/pages/table/entry.page.tsx",
+    "prototype/src/pages/table/source/aero-editor/AeroEditor.tsx",
+    "prototype/src/pages/table/source/aero-editor/AeroTextBackdrop.tsx",
+    "prototype/src/pages/table/source/aero-editor/confirmed-layout.json",
+    "prototype/src/pages/table/source/aero-editor/layout.ts",
+    "prototype/src/pages/table/source/aero-editor/style.css",
+    "prototype/src/pages/table/source/bagel/BagelExperience.tsx",
+    "prototype/src/pages/table/source/bagel/BagelGallery.tsx",
+    "prototype/src/pages/table/source/bagel/categories.ts",
+    "prototype/src/pages/table/source/bagel/style.css",
+    "prototype/src/pages/table/source/bread-logo/BreadLogo.tsx",
+    "prototype/src/pages/table/source/bread-logo/letters.ts",
+    "prototype/src/pages/table/source/bread-logo/style.css",
+    "prototype/src/pages/table/source/butter-demo/ButterCanvasSurface.tsx",
+    "prototype/src/pages/table/source/butter-demo/ButterDemo.tsx",
+    "prototype/src/pages/table/source/butter-demo/ButterSurface.tsx",
+    "prototype/src/pages/table/source/butter-demo/revealConfig.ts",
+    "prototype/src/pages/table/source/butter-demo/style.css",
+    "prototype/src/pages/table/source/components/BreadBackButton.tsx",
+    "prototype/src/pages/table/source/components/BreakfastScene.tsx",
+    "prototype/src/pages/table/source/components/ContentDialog.tsx",
+    "prototype/src/pages/table/source/components/HomeToaster.tsx",
+    "prototype/src/pages/table/source/components/ProjectVideo.tsx",
+    "prototype/src/pages/table/source/components/SceneObject.tsx",
+    "prototype/src/pages/table/source/components/SmellmasCase.tsx",
+    "prototype/src/pages/table/source/components/ToastCases.tsx",
+    "prototype/src/pages/table/source/components/breadBackButton.css",
+    "prototype/src/pages/table/source/data/codingCases.ts",
+    "prototype/src/pages/table/source/data/content.ts",
+    "prototype/src/pages/table/source/data/layout.json",
+    "prototype/src/pages/table/source/data/marketingCases.ts",
+    "prototype/src/pages/table/source/editorAccess.ts",
+    "prototype/src/pages/table/source/hooks/useBreakfastToaster.ts",
+    "prototype/src/pages/table/source/hooks/useToastExpansion.ts",
+    "prototype/src/pages/table/source/hooks/useToasting.ts",
+    "prototype/src/pages/table/source/index.tsx",
+    "prototype/src/pages/table/source/lib/sceneViewport.ts",
+    "prototype/src/pages/table/source/lib/shadow.ts",
+    "prototype/src/pages/table/source/lib/toasting.ts",
+    "prototype/src/pages/table/source/lib/tween.ts",
+    "prototype/src/pages/table/source/marketing-editor/confirmed-layout.json",
+    "prototype/src/pages/table/source/marketing-editor/layout.ts",
+    "prototype/src/pages/table/source/receipt-demo/PaperTexture.tsx",
+    "prototype/src/pages/table/source/receipt-demo/ReceiptBarcode.tsx",
+    "prototype/src/pages/table/source/receipt-demo/ReceiptDemo.tsx",
+    "prototype/src/pages/table/source/receipt-demo/ReceiptStylePanel.tsx",
+    "prototype/src/pages/table/source/receipt-demo/config.ts",
+    "prototype/src/pages/table/source/receipt-demo/curlGeometry.ts",
+    "prototype/src/pages/table/source/receipt-demo/paperEdges.ts",
+    "prototype/src/pages/table/source/receipt-demo/scrollGeometry.ts",
+    "prototype/src/pages/table/source/receipt-demo/style.css",
+    "prototype/src/pages/table/source/spiral-demo/GallerySettings.tsx",
+    "prototype/src/pages/table/source/spiral-demo/PhotoDetail.tsx",
+    "prototype/src/pages/table/source/spiral-demo/SpiralGallery.tsx",
+    "prototype/src/pages/table/source/spiral-demo/centerTransition.ts",
+    "prototype/src/pages/table/source/spiral-demo/galleryConfig.ts",
+    "prototype/src/pages/table/source/spiral-demo/galleryData.ts",
+    "prototype/src/pages/table/source/spiral-demo/helixGeometry.ts",
+    "prototype/src/pages/table/source/spiral-demo/lightEnvironment.ts",
+    "prototype/src/pages/table/source/spiral-demo/preloadGallery.ts",
+    "prototype/src/pages/table/source/spiral-demo/spiralReveal.ts",
+    "prototype/src/pages/table/source/spiral-demo/style.css",
+    "prototype/src/pages/table/source/spiral-demo/trackMotion.ts",
+    "prototype/src/pages/table/source/spiral-demo/useReducedMotion.ts",
+    "prototype/src/pages/table/source/style.css",
+    "prototype/src/pages/table/source/svgPaint.ts",
+    "prototype/src/pages/table/source/toast-notebook/NotebookProjects.tsx",
+    "prototype/src/pages/table/source/toast-notebook/ToastNotebook.tsx",
+    "prototype/src/pages/table/source/toast-notebook/projectLayout.ts",
+    "prototype/src/pages/table/source/toast-notebook/style.css",
+    "prototype/src/pages/table/source/toaster-demo/Layers.tsx",
+    "prototype/src/pages/table/source/toaster-demo/breads.ts",
+    "prototype/src/pages/table/source/toaster-demo/config.ts",
+    "prototype/src/pages/table/states/table.snapshots.json"
+  ],
+  "delivery_plan": {
+    "current_stage": "table",
+    "path": "prototype/delivery/artifacts/page-plan.json"
+  },
+  "delivery_review": {
+    "acceptance": {
+      "actual_source_sha256": "aa40a8b2472907427a233039289901f5ef2d9275acb25ab5ddf0f45b211c1a2b",
+      "evidence_kind": "source_diff_review_and_build",
+      "review": {
+        "preserve_passed": true,
+        "reason": "Compiled edit accepted without blocking LLM diff review",
+        "source_sha256": "aea2a3eac65cb0ab33e8f7fdee26657e98fc23e49d893b95012f06a394027f9d",
+        "target_passed": true
+      },
+      "scope_passed": true,
+      "target_passed": true,
+      "unexpected_paths": []
+    },
+    "builds": {
+      "behavior_checks": {
+        "table": []
+      },
+      "complete": true,
+      "errors": [],
+      "stale_page_ids": []
+    },
+    "complete": true,
+    "contract": "compact_v1",
+    "edit_id": "fa52e89482493d7f0acb366573ed99f42571c654bb310950b01793646fddabd0",
+    "evidence_kind": "source_and_build",
+    "plan_path": "prototype/delivery/artifacts/page-plan.json",
+    "qualification_kind": "independent_edit_v1",
+    "qualified_page_ids": [
+      "table"
+    ]
+  },
+  "delivery_summary": {
+    "delivered": 1,
+    "failed": 0,
+    "planned": 1,
+    "status": "complete"
+  },
+  "mark_ready": {
+    "publish_step_id": "publish_prototype_dist",
+    "route_path": "/",
+    "stage_id": "table",
+    "status": "passed",
+    "summary": "prototype dist package assembled and validated by mark_prototype_stage_ready"
+  },
+  "page_stages": [
+    {
+      "id": "table",
+      "page_id": "table",
+      "path": "/",
+      "status": "online"
+    }
+  ],
+  "routes": [
+    "/"
+  ],
+  "stage_verification": {
+    "plan_path": "prototype/delivery/artifacts/page-plan.json",
+    "receipt_path": "prototype/delivery/artifacts/receipt.json",
+    "route_path": "/",
+    "stage_id": "table",
+    "status": "passed"
+  }
+}

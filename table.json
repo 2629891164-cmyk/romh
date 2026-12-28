@@ -1,0 +1,43 @@
+{
+  "page_id": "table",
+  "stage_id": "M1",
+  "route_path": "/",
+  "title": "Toastfolio · 一张藏着作品的早餐桌",
+  "role": "Interactive breakfast-table portfolio with draggable toast slices triggering case books & Aero booth video, bagel 3D spiral photography gallery, scrollable receipt resume with curl physics, and interactive butter-spread surface.",
+  "platform": "desktop",
+  "split_reason": "single_page_entry",
+  "navigation": {
+    "targets": [],
+    "uses_components": []
+  },
+  "sections": [
+    {
+      "section_id": "s1",
+      "title": "Portfolio 交互面包字母标志"
+    },
+    {
+      "section_id": "s2",
+      "title": "原味吐司与猫猫吐司面包机交互"
+    },
+    {
+      "section_id": "s3",
+      "title": "个人简介小票与纸张卷曲"
+    },
+    {
+      "section_id": "s4",
+      "title": "内容创作贝果篮与螺旋摄影画廊"
+    },
+    {
+      "section_id": "s5",
+      "title": "黄油涂抹揭示社交入口"
+    }
+  ],
+  "responsive": {
+    "desktop": "16:9 interactive breakfast table centered in viewport with drag-to-toast & object overlays",
+    "mobile": "Stacked 16:9 scene window and overlay readers"
+  },
+  "functionality_hint": "Drag or activate plain toast or cat toast into the toaster; Click the receipt on the breakfast table; Click the bagel basket on the table; Click the butter dish on the table",
+  "visual_hint": "Warm illustrated breakfast table on textured cream background with draggable toasts, toaster, bagel basket, receipt resume, and butter knife surface",
+  "user_intent": "Toastfolio 灵感餐桌个人作品集 as an editable OJO prototype",
+  "not_owned": []
+}

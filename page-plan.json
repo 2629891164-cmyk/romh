@@ -1,0 +1,61 @@
+{
+  "schema": "compact_v1",
+  "input_identity": "0024df3db9f91b34ddef119b207a5611c321b9c93b90dfd11091bf03fe24881c",
+  "plan": {
+    "schema": "compact_v1",
+    "platform": "desktop",
+    "content_language": "zh-CN",
+    "entry_page_id": "table",
+    "pages": [
+      {
+        "page_id": "table",
+        "route_path": "/",
+        "source_refs": [],
+        "title": "Toastfolio · 一张藏着作品的早餐桌",
+        "task": {
+          "purpose": "Interactive breakfast-table portfolio with draggable toast slices triggering case books & Aero booth video, bagel 3D spiral photography gallery, scrollable receipt resume with curl physics, and interactive butter-spread surface.",
+          "content": [
+            "Portfolio 交互面包字母标志",
+            "原味吐司与猫猫吐司面包机交互",
+            "个人简介小票与纸张卷曲",
+            "内容创作贝果篮与螺旋摄影画廊",
+            "黄油涂抹揭示社交入口"
+          ],
+          "actions": [
+            {
+              "action_id": "toast_bread",
+              "intent": "Drag or activate plain toast or cat toast into the toaster",
+              "observable_result": "Bakes and opens the marketing notebook spread or coding showcase overlay",
+              "owner": "page"
+            },
+            {
+              "action_id": "open_receipt",
+              "intent": "Click the receipt on the breakfast table",
+              "observable_result": "Expands the scrollable resume receipt with 3D bottom paper curl",
+              "owner": "page"
+            },
+            {
+              "action_id": "open_bagels",
+              "intent": "Click the bagel basket on the table",
+              "observable_result": "Presents floating bagel categories and opens 3D spiral photo gallery",
+              "owner": "page"
+            },
+            {
+              "action_id": "spread_butter",
+              "intent": "Click the butter dish on the table",
+              "observable_result": "Opens interactive butter knife canvas reveal surface",
+              "owner": "page"
+            }
+          ],
+          "states": [
+            "Default view"
+          ],
+          "surfaces": []
+        }
+      }
+    ],
+    "shared_components": [],
+    "shared_state": []
+  },
+  "revision": "de972e2d6cc5676f3f659f62f1396903156bf2df3ceb98fe6181de56b3c9712c"
+}
