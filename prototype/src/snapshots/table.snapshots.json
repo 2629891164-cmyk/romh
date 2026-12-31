@@ -1,0 +1,41 @@
+{
+  "page": "table",
+  "snapshots": [
+    {
+      "id": "table-table",
+      "name": "早餐桌",
+      "purpose": "打开早餐桌",
+      "priority": "p0",
+      "state": {
+        "view": "table"
+      }
+    },
+    {
+      "id": "table-bagels",
+      "name": "贝果创意作品",
+      "purpose": "打开贝果创意作品",
+      "priority": "p1",
+      "state": {
+        "view": "bagels"
+      }
+    },
+    {
+      "id": "table-receipt",
+      "name": "个人介绍小票",
+      "purpose": "打开个人介绍小票",
+      "priority": "p1",
+      "state": {
+        "view": "receipt"
+      }
+    },
+    {
+      "id": "table-butter",
+      "name": "黄油联系卡",
+      "purpose": "打开黄油联系卡",
+      "priority": "p1",
+      "state": {
+        "view": "butter"
+      }
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "heading": {
+    "x": 324.4481954416884,
+    "y": 0.8052926457789271,
+    "w": 321.5441416449086,
+    "h": 73.22818755439513,
+    "rotation": 0
+  },
+  "title": {
+    "fontWeight": 650,
+    "color": "#ffffff",
+    "shadowColor": "#ffffff",
+    "shadowOpacity": 0.35,
+    "shadowX": 0,
+    "shadowY": 1,
+    "shadowBlur": 1,
+    "x": 328.1921099869452,
+    "y": 214.47775919277635,
+    "w": 321.26767841601395,
+    "h": 59.66270942123586,
+    "rotation": 0,
+    "fontSize": 25,
+    "lineHeight": 1.35,
+    "letterSpacing": 1,
+    "padding": 0,
+    "fontScaleX": 1,
+    "font": "serif",
+    "align": "center",
+    "text": "",
+    "textReadabilityVersion": 1
+  },
+  "description": {
+    "fontWeight": 700,
+    "color": "#ffffff",
+    "shadowColor": "#703c00",
+    "shadowOpacity": 1,
+    "shadowX": 0,
+    "shadowY": 1,
+    "shadowBlur": 1,
+    "x": 326.6227584384438,
+    "y": 296.84255012985807,
+    "w": 373.7550225304593,
+    "h": 94.55207726213858,
+    "rotation": 0,
+    "fontSize": 15,
+    "lineHeight": 1.7,
+    "letterSpacing": 0,
+    "padding": 0,
+    "fontScaleX": 1,
+    "font": "sans",
+    "align": "center",
+    "text": "",
+    "textReadabilityVersion": 1
+  },
+  "paper": {
+    "x": 331.12434725848567,
+    "y": 478.1083210944299,
+    "w": 265.92516754142935,
+    "h": 404.6825309965388,
+    "rotation": -92
+  },
+  "video": {
+    "x": 335.07224352697995,
+    "y": 474.7341234225413,
+    "w": 311.02120050043516,
+    "h": 165.32426294604005,
+    "rotation": 0
+  },
+  "glass": {
+    "x": 334.2855193479666,
+    "y": 250.04484319059836,
+    "w": 392.5478830269645,
+    "h": 176.85157494298267,
+    "rotation": 0,
+    "color": "#fff9eb",
+    "opacity": 0,
+    "blur": 1,
+    "radius": 18
+  }
+}
